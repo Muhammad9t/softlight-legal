@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paisabot — Privacy Policy</title>
+<meta name="description" content="Privacy Policy for the Paisabot Android app by Softlight Studio Apps.">
+<meta name="theme-color" content="#060609">
+<style>
+  :root {
+    --bg: #F7F7F8;
+    --surface: #FFFFFF;
+    --text: #0B0B0F;
+    --muted: #5E5E6B;
+    --border: #E6E6EB;
+    --accent: #2563EB;
+    --primary: #2F74FF;
+    --cyan: #22D3EE;
+    --night: #060609;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --surface: #111113;
+      --text: #F4F4F6;
+      --muted: #A0A0AB;
+      --border: #26262B;
+      --accent: #5C9DFF;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 56px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .hero {
+    margin-top: 24px;
+    border-radius: 24px;
+    background: radial-gradient(420px 260px at 85% 15%, rgba(34,211,238,0.18), transparent 70%),
+                radial-gradient(460px 300px at 20% 90%, rgba(47,116,255,0.22), transparent 70%),
+                var(--night);
+    color: #F4F4F6;
+    padding: 28px 24px;
+    border: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.5px; }
+  .hero p { margin: 0; color: #B8C0D0; font-size: 15px; }
+  .badge {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(61,214,140,0.14);
+    color: #3DD68C;
+    border: 1px solid rgba(61,214,140,0.3);
+  }
+  .card {
+    margin-top: 16px;
+    padding: 22px 24px;
+    border-radius: 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+  h2 { margin: 0 0 10px; font-size: 18px; letter-spacing: -0.2px; }
+  p, li { color: var(--muted); font-size: 15px; }
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  strong { color: var(--text); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; }
+  a { color: var(--accent); }
+  footer { margin-top: 28px; text-align: center; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="badge">On-Device Financial Data · Zero Bank Upload</div>
+    <h1>Paisabot — Privacy Policy</h1>
+    <p>Effective date: November 28, 2026 · Softlight Studio Apps</p>
+  </div>
+
+  <div class="card">
+    <h2>1. Overview</h2>
+    <p><strong>Paisabot</strong> is a local-first personal finance and expense tracker. Your transactions, account balances, and parsed bank alerts are stored <strong>strictly on your device</strong>. Paisabot has no user accounts, no backend servers, and never uploads or sells your financial data.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. Data Processed On-Device</h2>
+    <p>All transaction parsing and analytics happen strictly on your Android phone:</p>
+    <ul>
+      <li><strong>On-Device Financial Alert Parsing:</strong> Bank, digital wallet, and microfinance notifications and SMS alerts are filtered and parsed locally using on-device rules. Personal messages, OTPs, promotional messages, and carrier/VAS alerts are ignored and never stored.</li>
+      <li><strong>Local Ledger &amp; Finance Packs:</strong> Parsed transactions, Cash Wallet balances, Zakat assets, Withholding Tax (WHT) records, Committee (BC) trackers, Udhaar entries, and Payoneer/Wise FX links are stored exclusively in a local SQLite database (<code>paisabot_local.db</code>) inside the app's private storage.</li>
+      <li><strong>JSON Export:</strong> You can export your ledger to a local JSON file on your device at any time for personal backup.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3. Permissions Used</h2>
+    <ul>
+      <li><strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>):</strong> Optional permission used strictly on-device to read incoming bank, digital wallet, and bank SMS notifications in real time so expenses are logged automatically without manual entry.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used only to display local interactive Cash Wallet notifications (such as 1-tap logging after an ATM withdrawal).</li>
+      <li><strong>Internet (<code>INTERNET</code>) &amp; Advertising ID (<code>AD_ID</code>):</strong> Used solely by Google AdMob to display banner ads in the free tier and by Google Play Billing for Paisabot Pro upgrades. Your financial ledger and alerts are never transmitted over the internet.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>4. Third-Party Services (Ads &amp; Play Billing)</h2>
+    <p>The free version of Paisabot displays ads served by <strong>Google AdMob</strong>, which may collect device and advertising identifiers per Google's Privacy Policy. Optional <strong>Paisabot Pro</strong> subscriptions and lifetime unlocks are processed by <strong>Google Play Billing</strong>. Upgrading to Paisabot Pro disables all AdMob ad requests.</p>
+  </div>
+
+  <div class="card">
+    <h2>5. Deleting Your Data</h2>
+    <p>Because all transactions and finance records live solely on your device, you can delete individual items inside the app, clear app storage in Android Settings, or uninstall the app at any time.</p>
+  </div>
+
+  <div class="card">
+    <h2>6. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, email <a href="mailto:softlightstudioapps@gmail.com">softlightstudioapps@gmail.com</a>.</p>
+  </div>
+
+  <footer>Paisabot · Softlight Studio Apps</footer>
+</div>
+</body>
+</html>
